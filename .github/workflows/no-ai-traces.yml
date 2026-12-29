@@ -1,0 +1,27 @@
+name: Check No AI Agent Traces
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  no-ai-traces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run guard unit and hook tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Audit full commit history and tracked files
+        run: python3 scripts/check_no_ai_traces.py --history --tree
