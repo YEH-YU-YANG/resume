@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yu-Yang Yeh - Resume</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 8mm 11mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      font-family: "Liberation Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans CJK TC", sans-serif;
+      font-size: 8.45pt;
+      line-height: 1.25;
+      color: #111827;
+      background: #f3f4f6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 14px auto;
+      padding: 8mm 11mm;
+      background: #ffffff;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+    @media print {
+      html, body {
+        background: #ffffff;
+      }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+    a {
+      color: #111827;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      font-family: "Liberation Mono", "DejaVu Sans Mono", monospace;
+      font-size: 0.91em;
+    }
+    /* Header */
+    header {
+      margin-bottom: 4.5pt;
+    }
+    h1 {
+      font-size: 16.8pt;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: #090d16;
+      line-height: 1.12;
+    }
+    .name-zh {
+      font-size: 12.3pt;
+      font-weight: 600;
+      color: #1f2937;
+      margin-left: 3px;
+    }
+    .contact-line {
+      margin-top: 2pt;
+      font-size: 8.15pt;
+      color: #374151;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 5px;
+      align-items: center;
+    }
+    .sep {
+      color: #9ca3af;
+    }
+    /* Sections */
+    section {
+      margin-top: 4.8pt;
+    }
+    h2 {
+      font-size: 9.25pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.45px;
+      color: #090d16;
+      border-bottom: 1px solid #1f2937;
+      padding-bottom: 0.9pt;
+      margin-bottom: 3.2pt;
+    }
+    .summary-text {
+      font-size: 8.35pt;
+      line-height: 1.26;
+      color: #1f2937;
+    }
+    /* Entries */
+    .entry {
+      margin-bottom: 3.6pt;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .entry-title {
+      font-size: 8.75pt;
+      font-weight: 700;
+      color: #090d16;
+    }
+    .entry-tech {
+      font-weight: 600;
+      font-size: 8.05pt;
+      color: #374151;
+    }
+    .entry-date {
+      font-size: 8.15pt;
+      font-weight: 600;
+      color: #374151;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .entry-sub {
+      font-size: 8.05pt;
+      font-style: italic;
+      color: #374151;
+      margin-top: 0.2pt;
+      margin-bottom: 1pt;
+    }
+    ul {
+      margin-left: 11pt;
+      margin-top: 0.8pt;
+    }
+    li {
+      margin-bottom: 1.15pt;
+      font-size: 8.3pt;
+      line-height: 1.24;
+      color: #111827;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    /* Skills grid */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.3pt;
+      font-size: 8.28pt;
+      line-height: 1.24;
+    }
+    .skill-label {
+      font-weight: 700;
+      color: #090d16;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Yu-Yang Yeh <span class="name-zh">(葉昱揚)</span></h1>
+      <div class="contact-line">
+        <!-- Replace the span below with direct email and phone when rendering private application PDFs -->
+        <span>Email and phone available on request</span>
+        <span class="sep">·</span>
+        <a href="https://github.com/YEH-YU-YANG">github.com/YEH-YU-YANG</a>
+        <span class="sep">·</span>
+        <a href="https://www.linkedin.com/in/%E6%98%B1%E6%8F%9A-%E8%91%89-395a97331/">LinkedIn</a>
+        <span class="sep">·</span>
+        <span>Hsinchu &amp; Tainan, Taiwan</span>
+        <span class="sep">·</span>
+        <span><strong>Military Service:</strong> Completed (役畢)</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary-text">
+        M.S. candidate in Computer Science and Information Engineering at NCKU (graduating Sep 2027; military service completed) with a B.S. in CS from NTHU. Combines deep learning and physics-based 3D tomographic/medical imaging research with hand-written Verilog FPGA and digital logic design, C/C++ algorithmic foundations, and pre-registered statistical evaluation.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">M.S. in Computer Science and Information Engineering, National Cheng Kung University</div>
+          <div class="entry-date">Sep 2025 – Sep 2027 (expected)</div>
+        </div>
+        <ul>
+          <li><strong>Graduate Coursework:</strong> Deep Learning, Computer Vision, Digital Image Processing, Digital IC Design.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">B.S. in Computer Science, National Tsing Hua University</div>
+          <div class="entry-date">Sep 2020 – Jun 2024</div>
+        </div>
+        <ul>
+          <li><strong>Core Coursework:</strong> Data Structures, Algorithms, Operating Systems, Computer Architecture, Compiler Design, Hardware Design Lab (FPGA).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research &amp; Engineering Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Orientation-Dependent Enhancer Activity Modeling (M.S. Thesis)</span>
+            <span class="entry-tech"> | PyTorch, Python, Statistical Cross-Validation</span>
+          </div>
+          <div class="entry-date">2026 – Present</div>
+        </div>
+        <div class="entry-sub">
+          Regulatory Sequence Deep Learning on High-Throughput lentiMPRA Functional Genomics Data · National Cheng Kung University
+        </div>
+        <ul>
+          <li>Investigated orientation-dependent regulatory DNA enhancer activity in high-noise <code>lentiMPRA</code> assays, formulating a symmetry-aware sequence modeling approach to separate directional strand effects from strand-invariant baseline activity.</li>
+          <li>Designed an <strong>antisymmetric reverse-complement branch</strong> atop a frozen <strong>LegNet</strong> convolutional backbone so paired forward and reverse-complement sequences induce controlled directional predictions without overfitting pretrained representations.</li>
+          <li>Validated out-of-sample generalization across <strong>6 pre-registered test folds</strong> to prevent post-hoc fold selection, doubling WTC11 correlation from <strong>0.17 to 0.34</strong> over the baseline model.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Fan-Beam CBCT Metal Artifact Simulation &amp; Dual-Domain MAR Analysis</span>
+            <span class="entry-tech"> | Python, ODL, ASTRA, PyDICOM, NiBabel</span>
+          </div>
+          <div class="entry-date">Jan 2026</div>
+        </div>
+        <div class="entry-sub">
+          Tomographic Forward-Projection &amp; CBCT Restoration Workflow · <a href="https://github.com/YEH-YU-YANG/Dental-CBCT-Metal-Artifact-Simulation">github.com/YEH-YU-YANG/Dental-CBCT-Metal-Artifact-Simulation</a>
+        </div>
+        <ul>
+          <li>Formulated a fan-beam CT/CBCT synthetic metal artifact generation pipeline (<strong>ODL</strong>, <strong>ASTRA</strong>; 640 projection angles, 900 detectors) pairing forward RayTransform projection and Ram-Lak filtered back-projection (<strong>FBP</strong>) to produce paired (artifact, clean_gt) 3D volumes.</li>
+          <li>Modeled physical CBCT degradation factors including multi-material metallic attenuation (&mu; &isin; [2.5, 5.5]), Beer-Lambert quantum <strong>Poisson photon noise</strong>, and nonlinear polynomial sinogram <strong>beam hardening</strong>, alongside 3D EDT-watershed tooth-instance mask generation.</li>
+          <li>Built a clinical DICOM-to-NIfTI preprocessing and dual-domain MAR (<strong>InDuDoNet</strong>) analysis workflow (<code>PyDICOM</code>, <code>NiBabel</code>, <code>SimpleITK</code>) handling Z-slice monotonicity, isotropic voxel resampling, uncalibrated CBCT grayscale vs. 2500-HU threshold shifts, and residual comparison.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">Non-Destructive 3D Dental CBCT Jaw Separation &amp; Mesh Reconstruction</span>
+            <span class="entry-tech"> | Python, SciPy, scikit-image, PyVista</span>
+          </div>
+          <div class="entry-date">Jan 2026</div>
+        </div>
+        <div class="entry-sub">
+          3D Volumetric Geometry &amp; CBCT-to-IOS Quality Evaluation (<code>ToothSegmentation/ours</code>, evaluated across 18 clinical cases)
+        </div>
+        <ul>
+          <li>Addressed upper/lower tooth contact fusion in closed-bite 3D CBCT segmentation volumes across 18 clinical cases (including metallic-implant scans), avoiding planar cuts that truncate tooth crowns or roots.</li>
+          <li>Designed a multi-stage 3D geometric partitioning workflow combining 26-connected component filtering, voxel-weighted <strong>1D K-Means occlusal-plane estimation</strong>, and thick-core <strong>EDT-seeded watershed</strong> splitting (with <code>h-maxima</code> fallback and narrow-band interface refinement).</li>
+          <li>Reconstructed 3D triangulated surface meshes via <strong>PyVista Marching Cubes</strong> with normal orientation and quadric decimation (60k cells), evaluating volumetric CBCT reconstructions against paired intraoral optical surface scans (<code>.stl</code>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">FPGA Hardware System &amp; Digital Logic Implementation</span>
+            <span class="entry-tech"> | Verilog, Xilinx Artix-7 FPGA</span>
+          </div>
+          <div class="entry-date">2023 – 2026</div>
+        </div>
+        <div class="entry-sub">
+          NTHU Hardware Design Lab &amp; NCKU Digital IC Design Coursework · <a href="https://github.com/YEH-YU-YANG/NTHU-Hardware-Design-and-Lab">github.com/YEH-YU-YANG/NTHU-Hardware-Design-and-Lab</a>
+        </div>
+        <ul>
+          <li>Solo-designed and verified a 9-stage 640&times;480 @ 25 MHz VGA hardware puzzle system in hand-written <strong>Verilog</strong> on an <strong>Artix-7 Basys 3 FPGA</strong> (multi-object collision FSMs, color-key sprite alpha masking, 7-segment password lock), balancing procedural geometry logic against sprite Block RAMs (<strong>87% BRAM</strong> utilization).</li>
+          <li>Earned a <strong>70/70 lab code score</strong> across 8 NTHU Verilog FPGA labs (ALU datapaths, PS/2 keyboard FSM, Pmod I2S2 stereo audio, HC-SR04 ultrasonic / IR / PWM autonomous car), and completed foundational RTL, testbench, and synthesis assignments in graduate Digital IC Design (<code>NCKU-DIC</code>).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Open-Source Evaluation &amp; Verification</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div>
+            <span class="entry-title">CodeTrial — Open-Source AI Mock-Interview Platform</span>
+            <span class="entry-tech"> | Statistical Evaluation, Test-First Verification, Python</span>
+          </div>
+          <div class="entry-date">Sep 2026 – Present</div>
+        </div>
+        <div class="entry-sub">
+          Contributor (5 merged PRs, 5 peer PR reviews) in a 140+ contributor open-source project · <a href="https://github.com/sysprog21/codetrial">github.com/sysprog21/codetrial</a>
+        </div>
+        <ul>
+          <li>Designed and ran a <strong>pre-registered 4-arm evaluation</strong> of 360 LLM interviewer replies (<strong>PR #1045</strong>, merged), validating model labels against 30 blind hand-labels (97% agreement, Cohen's &kappa; = 0.93), reporting Holm-adjusted significance (p = 0.14) and intraclass correlation (ICC = 0.36, 2.4&times; design effect), and building an A/B probe isolating a speech-absent timer cue (5/30 vs. 5/30).</li>
+          <li>Drove automated bug-fix workflows strictly gated behind failing-first regression and mutation test suites across 5 merged PRs; audited 5 contributors' test-case PRs by reproducing their measurements and uncovered a documented validation command that ran <strong>0 tests</strong> yet reported success.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Teaching &amp; Leadership</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Lecturer, Information Sprout (資訊之芽) C/C++ Programming Course — National Tsing Hua University</div>
+          <div class="entry-date">2022 – 2023</div>
+        </div>
+        <ul>
+          <li>Taught two consecutive annual cohorts in C/C++ programming and algorithmic problem solving (pointers, memory management, operator overloading, STL data structures, and algorithmic complexity) for selected pre-college trainees.</li>
+          <li>Authored lecture handouts, recorded instructional videos, and maintained a public tutorial site of accepted C/C++ NEOJ judge solutions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div><span class="skill-label">Languages &amp; HDL:</span> Python, C, C++, Verilog (coursework familiarity: SystemVerilog, Tcl synthesis, Assembly, Lex/Yacc)</div>
+        <div><span class="skill-label">Deep Learning &amp; 3D Imaging:</span> PyTorch, NumPy, SciPy, scikit-image (3D EDT, Watershed, Morphology), ODL &amp; ASTRA Toolbox (Tomographic Projection &amp; FBP), PyVista (Marching Cubes, 3D Mesh Processing), OpenCV, SimpleITK, PyDICOM, NiBabel</div>
+        <div><span class="skill-label">Hardware, Evaluation &amp; Tooling:</span> Xilinx Vivado (Artix-7 FPGA, RTL/FSM Design, BRAM, VGA, I2S, PWM), Pre-Registered Statistical Evaluation (A/B Testing, Cohen's &kappa;, ICC, Multiple-Testing Control), Test-Driven Verification, Linux, Git, GitHub Actions CI</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
